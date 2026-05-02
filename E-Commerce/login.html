@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Game Center</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-tr from-purple-400 via-pink-500 to-orange-400 flex items-center justify-center min-h-screen">
+
+<div class="bg-white p-10 rounded-3xl shadow-2xl w-96 animate-fadeIn">
+  
+  <!-- Top Welcome Text -->
+  <h1 class="text-3xl font-extrabold mb-6 text-center text-purple-600">Welcome to Game Center</h1>
+  
+  <!-- Login Heading -->
+  <h2 class="text-2xl font-bold mb-6 text-center text-purple-700">Login</h2>
+
+  <form id="loginForm" class="flex flex-col gap-4">
+    <input type="text" id="loginUsername" placeholder="Username" class="p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-400">
+    <input type="password" id="loginPassword" placeholder="Password" class="p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-400">
+    <button type="submit" class="bg-gradient-to-r from-green-500 to-blue-500 text-white p-3 rounded-xl hover:from-blue-500 hover:to-green-500 transition font-bold">Login</button>
+  </form>
+
+  <p class="mt-4 text-center">Don't have an account? <a href="signup.html" class="text-purple-500 hover:underline">Sign Up</a></p>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
